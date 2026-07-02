@@ -1,0 +1,20 @@
+
+ • Building package verb
+From https://github.com/federicotdn/verb
+Updating /mnt/store/melpa/working/verb/
+Checking out 25a25456bb9ef5090d80105aaa8ad931f336a06e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/verb/
+  to /tmp/verb-T31nWT/verb-20260617.1912/
+    ob-verb.el -> ob-verb.el
+    verb-restclient.el -> verb-restclient.el
+    verb-util.el -> verb-util.el
+    verb.el -> verb.el
+Created verb-20260617.1912.tar containing:
+  verb-20260617.1912/
+  verb-20260617.1912/ob-verb.el
+  verb-20260617.1912/verb-pkg.el
+  verb-20260617.1912/verb-restclient.el
+  verb-20260617.1912/verb-util.el
+  verb-20260617.1912/verb.el
+Built verb in 2.427s, finished at 2026-07-02T00:54:47+0000

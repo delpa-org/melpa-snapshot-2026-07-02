@@ -1,0 +1,14 @@
+
+ • Building package tempel
+From https://github.com/minad/tempel
+Updating /mnt/store/melpa/working/tempel/
+Checking out 0cfeac15a3c92373d41a743d00a5cb9368eaa006
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/tempel/
+  to /tmp/tempel-d0UgTr/tempel-20260609.1545/
+    tempel.el -> tempel.el
+Created tempel-20260609.1545.tar containing:
+  tempel-20260609.1545/
+  tempel-20260609.1545/tempel-pkg.el
+  tempel-20260609.1545/tempel.el
+Built tempel in 2.929s, finished at 2026-07-02T00:51:13+0000

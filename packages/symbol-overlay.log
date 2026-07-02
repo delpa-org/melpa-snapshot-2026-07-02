@@ -1,0 +1,14 @@
+
+ • Building package symbol-overlay
+From https://github.com/wolray/symbol-overlay
+Updating /mnt/store/melpa/working/symbol-overlay/
+Checking out 253b957f5082603708b469d02ae8c31c58292823
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/symbol-overlay/
+  to /tmp/symbol-overlay-EaHvH2/symbol-overlay-20260423.1454/
+    symbol-overlay.el -> symbol-overlay.el
+Created symbol-overlay-20260423.1454.tar containing:
+  symbol-overlay-20260423.1454/
+  symbol-overlay-20260423.1454/symbol-overlay-pkg.el
+  symbol-overlay-20260423.1454/symbol-overlay.el
+Built symbol-overlay in 4.370s, finished at 2026-07-02T00:50:32+0000

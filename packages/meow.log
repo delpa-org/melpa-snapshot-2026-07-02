@@ -1,0 +1,46 @@
+
+ • Building package meow
+From https://github.com/meow-edit/meow
+Updating /mnt/store/melpa/working/meow/
+Checking out 96648fa6398222e1376422d01f5249afa2a25680
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/meow/
+  to /tmp/meow-yXLObJ/meow-20260619.1030/
+    meow-beacon.el -> meow-beacon.el
+    meow-cheatsheet-layout.el -> meow-cheatsheet-layout.el
+    meow-cheatsheet.el -> meow-cheatsheet.el
+    meow-command.el -> meow-command.el
+    meow-core.el -> meow-core.el
+    meow-esc.el -> meow-esc.el
+    meow-face.el -> meow-face.el
+    meow-helpers.el -> meow-helpers.el
+    meow-keymap.el -> meow-keymap.el
+    meow-keypad.el -> meow-keypad.el
+    meow-shims.el -> meow-shims.el
+    meow-thing.el -> meow-thing.el
+    meow-tutor.el -> meow-tutor.el
+    meow-util.el -> meow-util.el
+    meow-var.el -> meow-var.el
+    meow-visual.el -> meow-visual.el
+    meow.el -> meow.el
+Created meow-20260619.1030.tar containing:
+  meow-20260619.1030/
+  meow-20260619.1030/meow-beacon.el
+  meow-20260619.1030/meow-cheatsheet-layout.el
+  meow-20260619.1030/meow-cheatsheet.el
+  meow-20260619.1030/meow-command.el
+  meow-20260619.1030/meow-core.el
+  meow-20260619.1030/meow-esc.el
+  meow-20260619.1030/meow-face.el
+  meow-20260619.1030/meow-helpers.el
+  meow-20260619.1030/meow-keymap.el
+  meow-20260619.1030/meow-keypad.el
+  meow-20260619.1030/meow-pkg.el
+  meow-20260619.1030/meow-shims.el
+  meow-20260619.1030/meow-thing.el
+  meow-20260619.1030/meow-tutor.el
+  meow-20260619.1030/meow-util.el
+  meow-20260619.1030/meow-var.el
+  meow-20260619.1030/meow-visual.el
+  meow-20260619.1030/meow.el
+Built meow in 4.135s, finished at 2026-07-02T00:26:36+0000

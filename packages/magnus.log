@@ -1,0 +1,36 @@
+
+ • Building package magnus
+From https://github.com/hrishikeshs/magnus
+Updating /mnt/store/melpa/working/magnus/
+Checking out 58c6673d4740d98dcd1445c01c6930208341bc2c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/magnus/
+  to /tmp/magnus-rotFsD/magnus-20260618.36/
+    lint.el -> lint.el
+    magnus-attention.el -> magnus-attention.el
+    magnus-context.el -> magnus-context.el
+    magnus-coord.el -> magnus-coord.el
+    magnus-health.el -> magnus-health.el
+    magnus-instances.el -> magnus-instances.el
+    magnus-persistence.el -> magnus-persistence.el
+    magnus-process.el -> magnus-process.el
+    magnus-status.el -> magnus-status.el
+    magnus-trace.el -> magnus-trace.el
+    magnus-transient.el -> magnus-transient.el
+    magnus.el -> magnus.el
+Created magnus-20260618.36.tar containing:
+  magnus-20260618.36/
+  magnus-20260618.36/lint.el
+  magnus-20260618.36/magnus-attention.el
+  magnus-20260618.36/magnus-context.el
+  magnus-20260618.36/magnus-coord.el
+  magnus-20260618.36/magnus-health.el
+  magnus-20260618.36/magnus-instances.el
+  magnus-20260618.36/magnus-persistence.el
+  magnus-20260618.36/magnus-pkg.el
+  magnus-20260618.36/magnus-process.el
+  magnus-20260618.36/magnus-status.el
+  magnus-20260618.36/magnus-trace.el
+  magnus-20260618.36/magnus-transient.el
+  magnus-20260618.36/magnus.el
+Built magnus in 3.484s, finished at 2026-07-02T00:25:39+0000

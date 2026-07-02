@@ -1,0 +1,34 @@
+
+ • Building package debian-el
+From https://salsa.debian.org/emacsen-team/debian-el.git
+Updating /mnt/store/melpa/working/debian-el/
+Checking out d0f6cc8474fa0c022d738acdc159c1550188c991
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/debian-el/
+  to /tmp/debian-el-cjnuhA/debian-el-20260324.1738/
+    apt-deb822-sources.el -> apt-deb822-sources.el
+    apt-sources.el -> apt-sources.el
+    apt-utils.el -> apt-utils.el
+    deb-view.el -> deb-view.el
+    debian-autoloads.el -> debian-autoloads.el
+    debian-bug.el -> debian-bug.el
+    debian-el.el -> debian-el.el
+    gnus-BTS.el -> gnus-BTS.el
+    preseed.el -> preseed.el
+    debian-el.texi -> debian-el.texi
+Generating debian-el.info
+Created debian-el-20260324.1738.tar containing:
+  debian-el-20260324.1738/
+  debian-el-20260324.1738/apt-deb822-sources.el
+  debian-el-20260324.1738/apt-sources.el
+  debian-el-20260324.1738/apt-utils.el
+  debian-el-20260324.1738/deb-view.el
+  debian-el-20260324.1738/debian-autoloads.el
+  debian-el-20260324.1738/debian-bug.el
+  debian-el-20260324.1738/debian-el-pkg.el
+  debian-el-20260324.1738/debian-el.el
+  debian-el-20260324.1738/debian-el.info
+  debian-el-20260324.1738/dir
+  debian-el-20260324.1738/gnus-BTS.el
+  debian-el-20260324.1738/preseed.el
+Built debian-el in 5.403s, finished at 2026-07-01T23:55:30+0000
